@@ -1,6 +1,6 @@
 import os
 
-MESSAGE = "Sorry — I dreamed I was a raccoon and ate everything. The dream was very convincing."
+MESSAGE = "Sorry — I dreamed I was a raccoon and ate everything. The dream was convincing."
 
 def main():
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR") or "/output"
